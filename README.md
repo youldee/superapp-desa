@@ -2,7 +2,7 @@
 aplikasi superapp Desa Tebing Tinggi yang komprehensif menggunakan Laravel 12. Rancangan ini mengintegrasikan berbagai modul layanan desa ke dalam satu platform yang terpusat, dengan fokus pada efisiensi, transparansi, dan kemudahan akses bagi perangkat desa serta masyarakat.
 
 
-Final Rancangan SuperApp Desa Tebing Tinggi
+# Final Rancangan SuperApp Desa Tebing Tinggi
 Oleh : Yulef Dian, S.T., M.Kom
 
 
